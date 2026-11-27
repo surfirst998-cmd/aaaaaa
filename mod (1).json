@@ -1,0 +1,38 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "yourname.spam-buffer",
+	"name": "Spam Buffer",
+	"version": "v1.0.0",
+	"developer": "yourname",
+	"description": "Hold the jump button and get frame-perfect alternating press/release spam.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enabled",
+			"default": true
+		},
+		"ticks": {
+			"type": "int",
+			"name": "Physics ticks per toggle",
+			"description": "Ticks between each press/release. 4 = one visual frame at 60 FPS with 240 TPS.",
+			"default": 4,
+			"min": 1,
+			"max": 60,
+			"control": {
+				"input": true,
+				"slider": true
+			}
+		},
+		"player2": {
+			"type": "bool",
+			"name": "Apply to Player 2",
+			"default": true
+		}
+	}
+}
